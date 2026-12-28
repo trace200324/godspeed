@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineFlix - OTT Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">CINEFLIX</div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#movies">Movies</a>
+        <a href="#series">Series</a>
+        <a href="#mylist">My List</a>
+    </nav>
+
+    <div class="search">
+        <input type="text" id="search"
+        placeholder="Search movies...">
+    </div>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>THE MOVIE EXPERIENCE</h1>
+
+        <p>
+            Discover unlimited entertainment.
+            Watch your favourite movies, blockbuster
+            hits and exciting stories all in one place.
+        </p>
+
+        <button class="btn play" onclick="playMovie('Featured')">
+            ▶ Play Now
+        </button>
+
+        <button class="btn info"
+        onclick="document.getElementById('movies').scrollIntoView()">
+            More Info
+        </button>
+    </div>
+</section>
+
+<section class="section" id="movies">
+    <h2>Explore Movies</h2>
+
+    <div class="filters">
+        <button class="active" data-genre="All">All</button>
+        <button data-genre="Action">Action</button>
+        <button data-genre="Drama">Drama</button>
+        <button data-genre="Comedy">Comedy</button>
+        <button data-genre="Sci-Fi">Sci-Fi</button>
+    </div>
+
+    <div class="movie-container" id="movieContainer"></div>
+</section>
+
+<section class="section" id="series">
+    <h2>Popular Series</h2>
+    <p>Explore exciting entertainment and discover something new.</p>
+</section>
+
+<section class="section" id="mylist">
+    <h2>My Watchlist ❤️</h2>
+    <div class="movie-container" id="watchlist"></div>
+</section>
+
+<footer>
+    <p>© 2026 CineFlix | Your Entertainment Destination</p>
+    <p>Privacy Policy | Terms & Conditions | Contact Us</p>
+</footer>
+
+<div class="modal" id="videoModal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">✕</span>
+        <h2 id="videoTitle">Now Playing</h2>
+
+        <iframe id="videoFrame"
+        allow="autoplay; encrypted-media; picture-in-picture"
+        allowfullscreen></iframe>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
